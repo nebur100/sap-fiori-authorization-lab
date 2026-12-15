@@ -1,5 +1,7 @@
 # Rol de negocio Fiori con mínimo privilegio en SAP S/4HANA
 
+> **English summary:** Hands-on SAP security lab: design, build, test and transport of a least-privilege Fiori business role for a Finance user in SAP S/4HANA 2023 FPS02 (Fiori catalog, PFCG, SU24, organizational levels, S_SERVICE, STAUTHTRACE, transport).
+
 Laboratorio práctico de seguridad SAP: diseño, construcción, prueba y transporte de un rol de negocio para un usuario de Finanzas en **SAP S/4HANA 2023 FPS02**, aplicando el principio de **mínimo privilegio**.
 
 > Realizado en un sistema de formación de SAP (diciembre de 2026) como preparación de la certificación **SAP Certified – Security Administrator**.
